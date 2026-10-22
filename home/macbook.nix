@@ -6,6 +6,8 @@
     ./emacs/darwin.nix
   ];
 
+  work.enable = true;
+
   home = {
     username = "tikhon.jelvis";
     homeDirectory = "/Users/tikhon.jelvis";
