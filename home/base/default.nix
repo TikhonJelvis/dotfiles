@@ -16,7 +16,7 @@
     packages = with pkgs;
       let
         utils =
-          [ drive pandoc unzip zip _1password-cli poppler-utils aspell ]; # TODO: fix ptouch-print on macos?
+          [ drive pandoc unzip zip _1password-cli poppler-utils aspell jq ]; # TODO: fix ptouch-print on macos?
         development  =
           [ ghc lorri niv python3 poetry cachix stylish-haskell python3Packages.livereload uv postgresql ];
         aspell = pkgs.aspellWithDicts (d: [d.en d.ru]);

@@ -89,10 +89,10 @@
         "homepage": "",
         "owner": "nixos",
         "repo": "nixpkgs",
-        "rev": "8be7bd0c83f12e2e3bbba07c9044d6fed9e66f7f",
-        "sha256": "0j0mn3iqk9rqxx38f8k2grrwk836ry2zkvdy4dj42h0d7lwm1jj1",
+        "rev": "1e69be93f90631933f1b6cb823bc985c152d2575",
+        "sha256": "1l2gfhv0j1fcfld8yclkp2qcq177v03li37rljv1gww4gyz4zk0w",
         "type": "tarball",
-        "url": "https://github.com/nixos/nixpkgs/archive/8be7bd0c83f12e2e3bbba07c9044d6fed9e66f7f.tar.gz",
+        "url": "https://github.com/nixos/nixpkgs/archive/1e69be93f90631933f1b6cb823bc985c152d2575.tar.gz",
         "url_template": "https://github.com/<owner>/<repo>/archive/<rev>.tar.gz"
     },
     "screenshot-el": {

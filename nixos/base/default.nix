@@ -21,6 +21,8 @@
 
   nixpkgs.config.allowUnfree = true;
 
+  system.nixos.revision = (import ../../nix/sources.nix).nixpkgs.rev;
+
   environment.systemPackages = with pkgs; [
     nixos-generators # for setting up new machines; see nixos/new-machines.md
   ];
