@@ -1622,7 +1622,7 @@ shell buffer."
   :ensure t
   :custom
   ;; set explicitly because it differs from the org-managed default
-  (agent-shell-anthropic-default-model-id "claude-opus-5-5")
+  (agent-shell-anthropic-default-model-id "claude-opus-5-6")
   (agent-shell-anthropic-default-session-mode-id "bypassPermissions")
   ;; agent edits are saved right away, so keep formatters from
   ;; rewriting files out from under the agent
